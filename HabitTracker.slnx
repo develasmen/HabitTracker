@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HabitTracker.Abstracciones/HabitTracker.Abstracciones.csproj" />
+  <Project Path="HabitTracker.AccesoADatos/HabitTracker.AccesoADatos.csproj" />
+  <Project Path="HabitTracker.API/HabitTracker.API.csproj" />
+  <Project Path="HabitTracker.LogicaDeNegocio/HabitTracker.LogicaDeNegocio.csproj" />
+</Solution>
